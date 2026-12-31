@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rawal</title>
+  <style>
+    body { background:#111; color:#fff; font-family:sans-serif; text-align:center; padding:40px; }
+    a { display:block; color:#1db954; margin:16px; }
+  </style>
+</head>
+<body>
+  <h1>Rawal</h1>
+  <p>Artist from Karachi, Pakistan</p>
+  <a href="https://open.spotify.com/artist/1Zu35dCKI0Od5dY0sCiUGf">Spotify</a>
+  <a href="https://soundcloud.com/rawalmusic">SoundCloud</a>
+  <a href="https://instagram.com/rawalmusic">Instagram</a>
+</body>
+</html>
